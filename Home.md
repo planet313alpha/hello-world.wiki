@@ -1,1 +1,1 @@
-Azure for the wicked
+Azure for the wicked, dude
